@@ -32,7 +32,7 @@ def main() -> None:
     nib = parse_u8_array(data, "cs_mxfp4_nib")
     exp = parse_u8_array(data, "cs_mxfp4_exp")
 
-    bin_path = ROOT / "native" / "calcseek_model.bin"
+    bin_path = ROOT / "native" / "ustm-1-mxfp4.bin"
     blob = bin_path.read_bytes()
     magic = blob[:4]
     n_nib, n_exp, n_fp16, n_merges = struct.unpack("<IIII", blob[4:20])
@@ -68,7 +68,7 @@ def main() -> None:
     vocab = tok["model"]["vocab"]
     merges = tok["model"]["merges"]
 
-    print("CalcSeek-K3-155k v1 release verification")
+    print("USTM-1 (CalcSeek-K3-155k) v1 release verification")
     print(f"  magic / header        : {magic!r}, blocks={blocks}")
     print(f"  MXFP4 params          : {mxfp4_params:,}  ({len(nib):,} nibble B + {len(exp):,} exp B = {mxfp4_bytes:,} B = {mxfp4_bytes/1024:.2f} KiB)")
     print(f"  FP16 params           : {n_fp16:,}  ({fp16_bytes:,} B = {fp16_bytes/1024:.2f} KiB)")

@@ -108,7 +108,7 @@ def main() -> None:
     exp_nib = parse_u8_array(weights_c, "cs_mxfp4_nib")
     exp_exp = parse_u8_array(weights_c, "cs_mxfp4_exp")
 
-    bin_blob = (ROOT / "native" / "calcseek_model.bin").read_bytes()
+    bin_blob = (ROOT / "native" / "ustm-1-mxfp4.bin").read_bytes()
     n_nib, n_exp, n_fp16, _ = struct.unpack("<IIII", bin_blob[4:20])
     bin_nib = bin_blob[20 : 20 + n_nib]
     bin_exp = bin_blob[20 + n_nib : 20 + n_nib + n_exp]
