@@ -1,0 +1,325 @@
+[1;91mE-001h rocSHMEM[0m Could not open libnuma. Returning	[90mNUMAWrapper@src/gda/numa_wrapper.cpp:48[0m
+==================================================================================
+RUN: P3_calcseek_kda_155k_900m | preset=A4_kimi_kda_hybrid | device=cuda
+Params: 155,472 (FP4=152,832 [79.29 KB] + FP16=2,640 [5.16 KB] => 84.45 KB)
+Opt: Muon+AdamW (muon=122,880, adam=32,592) | Steps: 27,465 (900.0M toks, 3.00 epochs)
+WSD: warmup=2% decay=20% min=0.02 | MXFP4 W4A8 QAT from step 1,373 (45.0M toks)
+==================================================================================
+/home/mingay/engram-env/lib/python3.13/site-packages/torch/_dynamo/utils.py:4231: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /__w/TheRock/TheRock/external-builds/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:424.)
+  return node.target(*args, **kwargs)  # type: ignore[operator]
+/home/mingay/engram-env/lib/python3.13/site-packages/torch/_dynamo/utils.py:4231: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /__w/TheRock/TheRock/external-builds/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:484.)
+  return node.target(*args, **kwargs)  # type: ignore[operator]
+step     1/27465 (   0.0M ep=1) | loss=6.6439 | lr_m=0.002 | qat=0 |      430 tok/s | ETA 34870.8m
+step   150/27465 (   4.9M ep=1) | loss=5.5787 | lr_m=0.273 | qat=0 |   33,999 tok/s | ETA 438.8m
+step   300/27465 (   9.8M ep=1) | loss=4.2115 | lr_m=0.546 | qat=0 |   34,006 tok/s | ETA 436.3m
+step   450/27465 (  14.7M ep=1) | loss=3.5719 | lr_m=0.820 | qat=0 |   33,717 tok/s | ETA 437.6m
+step   600/27465 (  19.7M ep=1) | loss=3.1585 | lr_m=1.000 | qat=0 |   33,558 tok/s | ETA 437.2m
+step   750/27465 (  24.6M ep=1) | loss=2.9327 | lr_m=1.000 | qat=0 |   33,538 tok/s | ETA 435.0m
+step   900/27465 (  29.5M ep=1) | loss=2.8585 | lr_m=1.000 | qat=0 |   33,538 tok/s | ETA 432.6m
+step  1050/27465 (  34.4M ep=1) | loss=2.8037 | lr_m=1.000 | qat=0 |   33,531 tok/s | ETA 430.2m
+step  1200/27465 (  39.3M ep=1) | loss=2.7446 | lr_m=1.000 | qat=0 |   33,524 tok/s | ETA 427.9m
+step  1350/27465 (  44.2M ep=1) | loss=2.7302 | lr_m=1.000 | qat=0 |   33,529 tok/s | ETA 425.4m
+
+>>> [Step 1,373 / 45.0M] Enabling native MXFP4 W4A8 QAT! <<<
+step  1500/27465 (  49.2M ep=1) | loss=3.1387 | lr_m=1.000 | qat=1 |   32,119 tok/s | ETA 441.5m
+  [EVAL @  50.0M ep=0.17] val_chat_FP4=3.5161 (ppl 33.65) | val_prose_FP4=3.1273 (ppl 22.81) | BF16=3.4823 (gap=+0.0338)
+[1;91mE-001h rocSHMEM[0m Could not open libnuma. Returning	[90mNUMAWrapper@src/gda/numa_wrapper.cpp:48[0m
+[RESUME] Loaded /home/mingay/calc_llm/runs/P3_calcseek_kda_155k_900m/latest.pt at step 1,525/27,465 (best=3.5161)
+==================================================================================
+RUN: P3_calcseek_kda_155k_900m | preset=A4_kimi_kda_hybrid | device=cuda
+Params: 155,472 (FP4=152,832 [79.29 KB] + FP16=2,640 [5.16 KB] => 84.45 KB)
+Opt: Muon+AdamW (muon=122,880, adam=32,592) | Steps: 27,465 (900.0M toks, 3.00 epochs)
+WSD: warmup=2% decay=20% min=0.02 | MXFP4 W4A8 QAT from step 1,373 (45.0M toks)
+==================================================================================
+/home/mingay/engram-env/lib/python3.13/site-packages/torch/_dynamo/utils.py:4231: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /__w/TheRock/TheRock/external-builds/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:424.)
+  return node.target(*args, **kwargs)  # type: ignore[operator]
+/home/mingay/engram-env/lib/python3.13/site-packages/torch/_dynamo/utils.py:4231: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /__w/TheRock/TheRock/external-builds/pytorch/pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:484.)
+  return node.target(*args, **kwargs)  # type: ignore[operator]
+step  1526/27465 (  50.0M ep=1) | loss=3.0867 | lr_m=1.000 | qat=1 |    5,851 tok/s | ETA 2421.0m
+step  1650/27465 (  54.1M ep=1) | loss=3.0121 | lr_m=1.000 | qat=1 |   33,307 tok/s | ETA 423.3m
+step  1800/27465 (  59.0M ep=1) | loss=2.9704 | lr_m=1.000 | qat=1 |   33,388 tok/s | ETA 419.8m
+step  1950/27465 (  63.9M ep=1) | loss=3.0118 | lr_m=1.000 | qat=1 |   33,401 tok/s | ETA 417.2m
+step  2100/27465 (  68.8M ep=1) | loss=2.9743 | lr_m=1.000 | qat=1 |   33,342 tok/s | ETA 415.5m
+step  2250/27465 (  73.7M ep=1) | loss=3.0022 | lr_m=1.000 | qat=1 |   33,344 tok/s | ETA 413.0m
+step  2400/27465 (  78.6M ep=1) | loss=2.9613 | lr_m=1.000 | qat=1 |   33,369 tok/s | ETA 410.2m
+step  2550/27465 (  83.6M ep=1) | loss=2.9083 | lr_m=1.000 | qat=1 |   33,355 tok/s | ETA 407.9m
+step  2700/27465 (  88.5M ep=1) | loss=2.8976 | lr_m=1.000 | qat=1 |   33,375 tok/s | ETA 405.2m
+step  2850/27465 (  93.4M ep=1) | loss=2.8819 | lr_m=1.000 | qat=1 |   33,386 tok/s | ETA 402.7m
+step  3000/27465 (  98.3M ep=1) | loss=2.8748 | lr_m=1.000 | qat=1 |   33,875 tok/s | ETA 394.4m
+  [EVAL @  99.9M ep=0.33] val_chat_FP4=3.3457 (ppl 28.38) | val_prose_FP4=2.9133 (ppl 18.42) | BF16=3.2780 (gap=+0.0678)
+
+--- W4A8 MXFP4 CHATS @ 99.9M toks ---
+  <|u|>Hi!<|a|>Hey! Congratulations to take a few days.<|a|>Alright, I'm glad you're here. When the mor's really tough with you, Lebin.<|u|>
+  <|u|>How are you doing today?<|a|>I think you're doing a perform. So what do you know?<|u|>
+  <|u|>What did you do this weekend?<|a|>I don't know. I've been working for someone.<|u|>
+  <|u|>I am feeling a little sad today.<|a|>That's amazing! Let me know if you need any help with our new met.<|e|>
+  <|u|>What is your favorite food?<|a|>I don't know!<|u|>
+  <|u|>Can you tell me a short joke?<|a|>Okay, it's all my chasing. But it's always a good idea, I'm just thinking about it.<|u|>
+
+step  3150/27465 ( 103.2M ep=1) | loss=2.8850 | lr_m=1.000 | qat=1 |   33,912 tok/s | ETA 391.6m
+step  3300/27465 ( 108.1M ep=1) | loss=2.9107 | lr_m=1.000 | qat=1 |   33,372 tok/s | ETA 395.5m
+step  3450/27465 ( 113.0M ep=1) | loss=2.8703 | lr_m=1.000 | qat=1 |   33,376 tok/s | ETA 393.0m
+step  3600/27465 ( 118.0M ep=1) | loss=2.8809 | lr_m=1.000 | qat=1 |   33,366 tok/s | ETA 390.6m
+step  3750/27465 ( 122.9M ep=1) | loss=2.8963 | lr_m=1.000 | qat=1 |   33,399 tok/s | ETA 387.8m
+step  3900/27465 ( 127.8M ep=1) | loss=2.8304 | lr_m=1.000 | qat=1 |   33,912 tok/s | ETA 379.5m
+step  4050/27465 ( 132.7M ep=1) | loss=2.8624 | lr_m=1.000 | qat=1 |   33,898 tok/s | ETA 377.2m
+step  4200/27465 ( 137.6M ep=1) | loss=2.8961 | lr_m=1.000 | qat=1 |   33,885 tok/s | ETA 375.0m
+step  4350/27465 ( 142.5M ep=1) | loss=2.8633 | lr_m=1.000 | qat=1 |   33,888 tok/s | ETA 372.5m
+step  4500/27465 ( 147.5M ep=1) | loss=2.8304 | lr_m=1.000 | qat=1 |   33,894 tok/s | ETA 370.0m
+  [EVAL @ 149.9M ep=0.50] val_chat_FP4=3.3035 (ppl 27.21) | val_prose_FP4=2.8720 (ppl 17.67) | BF16=3.2183 (gap=+0.0852)
+step  4650/27465 ( 152.4M ep=1) | loss=2.7818 | lr_m=1.000 | qat=1 |   33,902 tok/s | ETA 367.5m
+step  4800/27465 ( 157.3M ep=1) | loss=2.8737 | lr_m=1.000 | qat=1 |   33,907 tok/s | ETA 365.1m
+step  4950/27465 ( 162.2M ep=1) | loss=2.8693 | lr_m=1.000 | qat=1 |   33,897 tok/s | ETA 362.8m
+step  5100/27465 ( 167.1M ep=1) | loss=2.8210 | lr_m=1.000 | qat=1 |   33,895 tok/s | ETA 360.4m
+step  5250/27465 ( 172.0M ep=1) | loss=2.8354 | lr_m=1.000 | qat=1 |   33,897 tok/s | ETA 357.9m
+step  5400/27465 ( 176.9M ep=1) | loss=2.8172 | lr_m=1.000 | qat=1 |   33,897 tok/s | ETA 355.5m
+step  5550/27465 ( 181.9M ep=1) | loss=2.7881 | lr_m=1.000 | qat=1 |   33,900 tok/s | ETA 353.1m
+step  5700/27465 ( 186.8M ep=1) | loss=2.8521 | lr_m=1.000 | qat=1 |   33,912 tok/s | ETA 350.5m
+step  5850/27465 ( 191.7M ep=1) | loss=2.8363 | lr_m=1.000 | qat=1 |   33,910 tok/s | ETA 348.1m
+step  6000/27465 ( 196.6M ep=1) | loss=2.8270 | lr_m=1.000 | qat=1 |   33,908 tok/s | ETA 345.7m
+  [EVAL @ 199.9M ep=0.67] val_chat_FP4=3.2721 (ppl 26.37) | val_prose_FP4=2.8265 (ppl 16.89) | BF16=3.1860 (gap=+0.0861)
+
+--- W4A8 MXFP4 CHATS @ 199.9M toks ---
+  <|u|>Hi!<|a|>Hey, what's up?<|u|>
+  <|u|>How are you doing today?<|a|>I'm good. So, what's up?<|u|>
+  <|u|>What did you do this weekend?<|a|>Maybe we could go inside in yourself.<|u|>
+  <|u|>I am feeling a little sad today.<|a|>That's a good idea!<|u|>
+  <|u|>What is your favorite food?<|a|>I don't know what else I can do to help.<|u|>
+  <|u|>Can you tell me a short joke?<|a|>I'm glad you're here. It's so important to have to be careful.<|u|>
+
+step  6150/27465 ( 201.5M ep=1) | loss=2.8168 | lr_m=1.000 | qat=1 |   33,912 tok/s | ETA 343.3m
+step  6300/27465 ( 206.4M ep=1) | loss=2.8228 | lr_m=1.000 | qat=1 |   33,481 tok/s | ETA 345.2m
+step  6450/27465 ( 211.4M ep=1) | loss=2.8761 | lr_m=1.000 | qat=1 |   33,504 tok/s | ETA 342.6m
+step  6600/27465 ( 216.3M ep=1) | loss=2.8210 | lr_m=1.000 | qat=1 |   33,906 tok/s | ETA 336.1m
+step  6750/27465 ( 221.2M ep=1) | loss=2.8313 | lr_m=1.000 | qat=1 |   33,897 tok/s | ETA 333.8m
+step  6900/27465 ( 226.1M ep=1) | loss=2.8297 | lr_m=1.000 | qat=1 |   33,897 tok/s | ETA 331.3m
+step  7050/27465 ( 231.0M ep=1) | loss=2.7973 | lr_m=1.000 | qat=1 |   33,908 tok/s | ETA 328.8m
+step  7200/27465 ( 235.9M ep=1) | loss=2.8304 | lr_m=1.000 | qat=1 |   33,906 tok/s | ETA 326.4m
+step  7350/27465 ( 240.8M ep=1) | loss=2.7839 | lr_m=1.000 | qat=1 |   33,899 tok/s | ETA 324.1m
+step  7500/27465 ( 245.8M ep=1) | loss=2.8077 | lr_m=1.000 | qat=1 |   33,898 tok/s | ETA 321.7m
+  [EVAL @ 249.9M ep=0.83] val_chat_FP4=3.2438 (ppl 25.63) | val_prose_FP4=2.7933 (ppl 16.33) | BF16=3.1773 (gap=+0.0665)
+step  7650/27465 ( 250.7M ep=1) | loss=2.8038 | lr_m=1.000 | qat=1 |   33,906 tok/s | ETA 319.2m
+step  7800/27465 ( 255.6M ep=1) | loss=2.7625 | lr_m=1.000 | qat=1 |   33,899 tok/s | ETA 316.8m
+step  7950/27465 ( 260.5M ep=1) | loss=2.8227 | lr_m=1.000 | qat=1 |   33,893 tok/s | ETA 314.5m
+step  8100/27465 ( 265.4M ep=1) | loss=2.7664 | lr_m=1.000 | qat=1 |   33,890 tok/s | ETA 312.1m
+step  8250/27465 ( 270.3M ep=1) | loss=2.7984 | lr_m=1.000 | qat=1 |   33,896 tok/s | ETA 309.6m
+step  8400/27465 ( 275.3M ep=1) | loss=2.7753 | lr_m=1.000 | qat=1 |   33,438 tok/s | ETA 311.4m
+step  8550/27465 ( 280.2M ep=1) | loss=2.7735 | lr_m=1.000 | qat=1 |   33,382 tok/s | ETA 309.5m
+step  8700/27465 ( 285.1M ep=1) | loss=2.7581 | lr_m=1.000 | qat=1 |   33,379 tok/s | ETA 307.0m
+step  8850/27465 ( 290.0M ep=1) | loss=2.7713 | lr_m=1.000 | qat=1 |   33,360 tok/s | ETA 304.7m
+step  9000/27465 ( 294.9M ep=1) | loss=2.7570 | lr_m=1.000 | qat=1 |   33,318 tok/s | ETA 302.7m
+step  9150/27465 ( 299.8M ep=1) | loss=2.7205 | lr_m=1.000 | qat=1 |   33,342 tok/s | ETA 300.0m
+  [EVAL @ 299.8M ep=1.00] val_chat_FP4=3.2306 (ppl 25.29) | val_prose_FP4=2.7888 (ppl 16.26) | BF16=3.1591 (gap=+0.0715)
+
+--- W4A8 MXFP4 CHATS @ 299.8M toks ---
+  <|u|>Hi!<|a|>Hey!<|a|>Hey, Drow! I'm Kun.<|u|>
+  <|u|>How are you doing today?<|a|>I'm good, just trying to get a lot of restorge and beautiful counting.<|u|>
+  <|u|>What did you do this weekend?<|a|>I don't know.<|u|>
+  <|u|>I am feeling a little sad today.<|a|>Alright, I'm glad you're enjoying it.<|u|>
+  <|u|>What is your favorite food?<|a|>I'm sorry, but my favorite tuins are a great way to be careful.<|u|>
+  <|u|>Can you tell me a short joke?<|a|>Yes, I'm sure you're feeling really helpful.<|u|>
+
+step  9300/27465 ( 304.7M ep=2) | loss=2.7968 | lr_m=1.000 | qat=1 |   33,346 tok/s | ETA 297.5m
+step  9450/27465 ( 309.7M ep=2) | loss=2.7532 | lr_m=1.000 | qat=1 |   33,337 tok/s | ETA 295.1m
+step  9600/27465 ( 314.6M ep=2) | loss=2.7956 | lr_m=1.000 | qat=1 |   33,320 tok/s | ETA 292.8m
+step  9750/27465 ( 319.5M ep=2) | loss=2.7960 | lr_m=1.000 | qat=1 |   33,315 tok/s | ETA 290.4m
+step  9900/27465 ( 324.4M ep=2) | loss=2.7692 | lr_m=1.000 | qat=1 |   33,306 tok/s | ETA 288.0m
+step 10050/27465 ( 329.3M ep=2) | loss=2.7692 | lr_m=1.000 | qat=1 |   33,333 tok/s | ETA 285.3m
+step 10200/27465 ( 334.2M ep=2) | loss=2.7252 | lr_m=1.000 | qat=1 |   33,334 tok/s | ETA 282.9m
+step 10350/27465 ( 339.1M ep=2) | loss=2.8056 | lr_m=1.000 | qat=1 |   33,334 tok/s | ETA 280.4m
+step 10500/27465 ( 344.1M ep=2) | loss=2.7677 | lr_m=1.000 | qat=1 |   33,330 tok/s | ETA 278.0m
+step 10650/27465 ( 349.0M ep=2) | loss=2.7154 | lr_m=1.000 | qat=1 |   33,353 tok/s | ETA 275.3m
+  [EVAL @ 349.8M ep=1.17] val_chat_FP4=3.2301 (ppl 25.28) | val_prose_FP4=2.7943 (ppl 16.35) | BF16=3.1584 (gap=+0.0716)
+  [CKPT] Saved epoch_1.pt
+step 10800/27465 ( 353.9M ep=2) | loss=2.7833 | lr_m=1.000 | qat=1 |   33,751 tok/s | ETA 269.7m
+step 10950/27465 ( 358.8M ep=2) | loss=2.7511 | lr_m=1.000 | qat=1 |   33,889 tok/s | ETA 266.1m
+step 11100/27465 ( 363.7M ep=2) | loss=2.7743 | lr_m=1.000 | qat=1 |   33,891 tok/s | ETA 263.7m
+step 11250/27465 ( 368.6M ep=2) | loss=2.7522 | lr_m=1.000 | qat=1 |   33,895 tok/s | ETA 261.3m
+step 11400/27465 ( 373.6M ep=2) | loss=2.7522 | lr_m=1.000 | qat=1 |   33,895 tok/s | ETA 258.9m
+step 11550/27465 ( 378.5M ep=2) | loss=2.7453 | lr_m=1.000 | qat=1 |   33,884 tok/s | ETA 256.5m
+step 11700/27465 ( 383.4M ep=2) | loss=2.7440 | lr_m=1.000 | qat=1 |   33,887 tok/s | ETA 254.1m
+step 11850/27465 ( 388.3M ep=2) | loss=2.8036 | lr_m=1.000 | qat=1 |   33,889 tok/s | ETA 251.6m
+step 12000/27465 ( 393.2M ep=2) | loss=2.7613 | lr_m=1.000 | qat=1 |   33,891 tok/s | ETA 249.2m
+step 12150/27465 ( 398.1M ep=2) | loss=2.7452 | lr_m=1.000 | qat=1 |   33,896 tok/s | ETA 246.8m
+  [EVAL @ 399.8M ep=1.33] val_chat_FP4=3.2309 (ppl 25.30) | val_prose_FP4=2.7784 (ppl 16.09) | BF16=3.1582 (gap=+0.0727)
+
+--- W4A8 MXFP4 CHATS @ 399.8M toks ---
+  <|u|>Hi!<|a|>Hey, Sruck. I'm Dirry. I'm not sure if you're just going to do something to get to go out.<|u|>
+  <|u|>How are you doing today?<|a|>It's amazing. There was a little bit about the front of the day.<|u|>
+  <|u|>What did you do this weekend?<|a|>I don't know. I was just looking for a bad path and then, it's not a big person.<|u|>
+  <|u|>I am feeling a little sad today.<|a|>What matters to me?<|u|>
+  <|u|>What is your favorite food?<|a|>I don't know what happened, but it's just so many people.<|u|>
+  <|u|>Can you tell me a short joke?<|a|>I don't want to. I'm not going to return somewhere.<|u|>
+
+step 12300/27465 ( 403.0M ep=2) | loss=2.7843 | lr_m=1.000 | qat=1 |   33,886 tok/s | ETA 244.4m
+step 12450/27465 ( 408.0M ep=2) | loss=2.7481 | lr_m=1.000 | qat=1 |   33,885 tok/s | ETA 242.0m
+step 12600/27465 ( 412.9M ep=2) | loss=2.7460 | lr_m=1.000 | qat=1 |   33,880 tok/s | ETA 239.6m
+step 12750/27465 ( 417.8M ep=2) | loss=2.7564 | lr_m=1.000 | qat=1 |   33,890 tok/s | ETA 237.1m
+step 12900/27465 ( 422.7M ep=2) | loss=2.7755 | lr_m=1.000 | qat=1 |   33,888 tok/s | ETA 234.7m
+step 13050/27465 ( 427.6M ep=2) | loss=2.8031 | lr_m=1.000 | qat=1 |   33,883 tok/s | ETA 232.3m
+step 13200/27465 ( 432.5M ep=2) | loss=2.7278 | lr_m=1.000 | qat=1 |   33,882 tok/s | ETA 229.9m
+step 13350/27465 ( 437.5M ep=2) | loss=2.7794 | lr_m=1.000 | qat=1 |   33,884 tok/s | ETA 227.5m
+step 13500/27465 ( 442.4M ep=2) | loss=2.7615 | lr_m=1.000 | qat=1 |   33,887 tok/s | ETA 225.1m
+step 13650/27465 ( 447.3M ep=2) | loss=2.7599 | lr_m=1.000 | qat=1 |   33,883 tok/s | ETA 222.7m
+  [EVAL @ 449.7M ep=1.50] val_chat_FP4=3.2247 (ppl 25.15) | val_prose_FP4=2.7744 (ppl 16.03) | BF16=3.1533 (gap=+0.0715)
+step 13800/27465 ( 452.2M ep=2) | loss=2.7418 | lr_m=1.000 | qat=1 |   33,884 tok/s | ETA 220.2m
+step 13950/27465 ( 457.1M ep=2) | loss=2.7444 | lr_m=1.000 | qat=1 |   33,879 tok/s | ETA 217.9m
+step 14100/27465 ( 462.0M ep=2) | loss=2.8083 | lr_m=1.000 | qat=1 |   33,874 tok/s | ETA 215.5m
+step 14250/27465 ( 466.9M ep=2) | loss=2.7687 | lr_m=1.000 | qat=1 |   33,880 tok/s | ETA 213.0m
+step 14400/27465 ( 471.9M ep=2) | loss=2.7954 | lr_m=1.000 | qat=1 |   33,882 tok/s | ETA 210.6m
+step 14550/27465 ( 476.8M ep=2) | loss=2.7969 | lr_m=1.000 | qat=1 |   33,882 tok/s | ETA 208.2m
+step 14700/27465 ( 481.7M ep=2) | loss=2.7806 | lr_m=1.000 | qat=1 |   33,879 tok/s | ETA 205.8m
+step 14850/27465 ( 486.6M ep=2) | loss=2.7613 | lr_m=1.000 | qat=1 |   33,885 tok/s | ETA 203.3m
+step 15000/27465 ( 491.5M ep=2) | loss=2.7478 | lr_m=1.000 | qat=1 |   33,884 tok/s | ETA 200.9m
+step 15150/27465 ( 496.4M ep=2) | loss=2.8150 | lr_m=1.000 | qat=1 |   33,889 tok/s | ETA 198.5m
+  [EVAL @ 499.7M ep=1.67] val_chat_FP4=3.2165 (ppl 24.94) | val_prose_FP4=2.7609 (ppl 15.81) | BF16=3.1469 (gap=+0.0696)
+
+--- W4A8 MXFP4 CHATS @ 499.7M toks ---
+  <|u|>Hi!<|a|>Hey, I'm Mr. TVih. I was thinking I had a lot of stuff.<|u|>
+  <|u|>How are you doing today?<|a|>Yes, I'm tired.<|e|>
+  <|u|>What did you do this weekend?<|a|>I was just glad to hear that. There were not that I was just so scared.<|u|>
+  <|u|>I am feeling a little sad today.<|a|>It's the best. I really like it.<|u|>
+  <|u|>What is your favorite food?<|a|>Well, there's nothing to do.<|u|>
+  <|u|>Can you tell me a short joke?<|a|>I'm sorry. I didn't mean to be it.<|u|>
+
+step 15300/27465 ( 501.4M ep=2) | loss=2.7289 | lr_m=1.000 | qat=1 |   33,891 tok/s | ETA 196.0m
+step 15450/27465 ( 506.3M ep=2) | loss=2.7708 | lr_m=1.000 | qat=1 |   33,891 tok/s | ETA 193.6m
+step 15600/27465 ( 511.2M ep=2) | loss=2.7756 | lr_m=1.000 | qat=1 |   33,900 tok/s | ETA 191.1m
+step 15750/27465 ( 516.1M ep=2) | loss=2.7292 | lr_m=1.000 | qat=1 |   33,897 tok/s | ETA 188.7m
+step 15900/27465 ( 521.0M ep=2) | loss=2.7528 | lr_m=1.000 | qat=1 |   33,896 tok/s | ETA 186.3m
+step 16050/27465 ( 525.9M ep=2) | loss=2.7542 | lr_m=1.000 | qat=1 |   33,892 tok/s | ETA 183.9m
+step 16200/27465 ( 530.8M ep=2) | loss=2.7158 | lr_m=1.000 | qat=1 |   33,890 tok/s | ETA 181.5m
+step 16350/27465 ( 535.8M ep=2) | loss=2.7476 | lr_m=1.000 | qat=1 |   33,888 tok/s | ETA 179.1m
+step 16500/27465 ( 540.7M ep=2) | loss=2.7429 | lr_m=1.000 | qat=1 |   33,885 tok/s | ETA 176.7m
+step 16650/27465 ( 545.6M ep=2) | loss=2.7912 | lr_m=1.000 | qat=1 |   33,888 tok/s | ETA 174.3m
+  [EVAL @ 549.7M ep=1.83] val_chat_FP4=3.2328 (ppl 25.35) | val_prose_FP4=2.7716 (ppl 15.98) | BF16=3.1440 (gap=+0.0888)
+step 16800/27465 ( 550.5M ep=2) | loss=2.7202 | lr_m=1.000 | qat=1 |   33,899 tok/s | ETA 171.8m
+step 16950/27465 ( 555.4M ep=2) | loss=2.7848 | lr_m=1.000 | qat=1 |   33,888 tok/s | ETA 169.5m
+step 17100/27465 ( 560.3M ep=2) | loss=2.7700 | lr_m=1.000 | qat=1 |   33,889 tok/s | ETA 167.0m
+step 17250/27465 ( 565.2M ep=2) | loss=2.7717 | lr_m=1.000 | qat=1 |   33,890 tok/s | ETA 164.6m
+step 17400/27465 ( 570.2M ep=2) | loss=2.7377 | lr_m=1.000 | qat=1 |   33,899 tok/s | ETA 162.2m
+step 17550/27465 ( 575.1M ep=2) | loss=2.7550 | lr_m=1.000 | qat=1 |   33,896 tok/s | ETA 159.7m
+step 17700/27465 ( 580.0M ep=2) | loss=2.7679 | lr_m=1.000 | qat=1 |   33,895 tok/s | ETA 157.3m
+step 17850/27465 ( 584.9M ep=2) | loss=2.7684 | lr_m=1.000 | qat=1 |   33,886 tok/s | ETA 155.0m
+step 18000/27465 ( 589.8M ep=2) | loss=2.7794 | lr_m=1.000 | qat=1 |   33,890 tok/s | ETA 152.5m
+step 18150/27465 ( 594.7M ep=2) | loss=2.7788 | lr_m=1.000 | qat=1 |   33,899 tok/s | ETA 150.1m
+step 18300/27465 ( 599.7M ep=2) | loss=2.7212 | lr_m=1.000 | qat=1 |   33,897 tok/s | ETA 147.7m
+  [EVAL @ 599.7M ep=2.00] val_chat_FP4=3.2245 (ppl 25.14) | val_prose_FP4=2.7678 (ppl 15.92) | BF16=3.1350 (gap=+0.0896)
+
+--- W4A8 MXFP4 CHATS @ 599.7M toks ---
+  <|u|>Hi!<|a|>Hey, I just found you a few monster.<|u|>
+  <|u|>How are you doing today?<|a|>It's just not a big stupid than the party.<|u|>
+  <|u|>What did you do this weekend?<|a|>I wasn't sure. Just just getting a little bit at the air and hanging out with friends.<|u|>
+  <|u|>I am feeling a little sad today.<|a|>It's a little bit of a bager.<|u|>
+  <|u|>What is your favorite food?<|a|>Well, I was just trying to help.<|u|>
+  <|u|>Can you tell me a short joke?<|a|>I don't know. I just hope you want to talk to you for a while.<|u|>
+
+step 18450/27465 ( 604.6M ep=3) | loss=2.7605 | lr_m=1.000 | qat=1 |   33,898 tok/s | ETA 145.2m
+step 18600/27465 ( 609.5M ep=3) | loss=2.7627 | lr_m=1.000 | qat=1 |   33,890 tok/s | ETA 142.9m
+step 18750/27465 ( 614.4M ep=3) | loss=2.7069 | lr_m=1.000 | qat=1 |   33,893 tok/s | ETA 140.4m
+step 18900/27465 ( 619.3M ep=3) | loss=2.7499 | lr_m=1.000 | qat=1 |   33,891 tok/s | ETA 138.0m
+step 19050/27465 ( 624.2M ep=3) | loss=2.7538 | lr_m=1.000 | qat=1 |   33,885 tok/s | ETA 135.6m
+step 19200/27465 ( 629.1M ep=3) | loss=2.7437 | lr_m=1.000 | qat=1 |   33,885 tok/s | ETA 133.2m
+step 19350/27465 ( 634.1M ep=3) | loss=2.7400 | lr_m=1.000 | qat=1 |   33,890 tok/s | ETA 130.8m
+step 19500/27465 ( 639.0M ep=3) | loss=2.7596 | lr_m=1.000 | qat=1 |   33,880 tok/s | ETA 128.4m
+step 19650/27465 ( 643.9M ep=3) | loss=2.7799 | lr_m=1.000 | qat=1 |   33,879 tok/s | ETA 126.0m
+step 19800/27465 ( 648.8M ep=3) | loss=2.7438 | lr_m=1.000 | qat=1 |   33,877 tok/s | ETA 123.6m
+  [EVAL @ 649.6M ep=2.17] val_chat_FP4=3.2204 (ppl 25.04) | val_prose_FP4=2.7666 (ppl 15.90) | BF16=3.1301 (gap=+0.0903)
+  [CKPT] Saved epoch_2.pt
+step 19950/27465 ( 653.7M ep=3) | loss=2.7935 | lr_m=1.000 | qat=1 |   33,882 tok/s | ETA 121.1m
+step 20100/27465 ( 658.6M ep=3) | loss=2.7340 | lr_m=1.000 | qat=1 |   33,876 tok/s | ETA 118.7m
+step 20250/27465 ( 663.6M ep=3) | loss=2.7070 | lr_m=1.000 | qat=1 |   33,882 tok/s | ETA 116.3m
+step 20400/27465 ( 668.5M ep=3) | loss=2.7607 | lr_m=1.000 | qat=1 |   33,878 tok/s | ETA 113.9m
+step 20550/27465 ( 673.4M ep=3) | loss=2.7666 | lr_m=1.000 | qat=1 |   33,881 tok/s | ETA 111.5m
+step 20700/27465 ( 678.3M ep=3) | loss=2.7701 | lr_m=1.000 | qat=1 |   33,870 tok/s | ETA 109.1m
+step 20850/27465 ( 683.2M ep=3) | loss=2.7502 | lr_m=1.000 | qat=1 |   33,876 tok/s | ETA 106.6m
+step 21000/27465 ( 688.1M ep=3) | loss=2.7371 | lr_m=1.000 | qat=1 |   33,884 tok/s | ETA 104.2m
+step 21150/27465 ( 693.0M ep=3) | loss=2.7218 | lr_m=1.000 | qat=1 |   33,879 tok/s | ETA 101.8m
+step 21300/27465 ( 698.0M ep=3) | loss=2.7468 | lr_m=1.000 | qat=1 |   33,878 tok/s | ETA  99.4m
+  [EVAL @ 699.6M ep=2.33] val_chat_FP4=3.2141 (ppl 24.88) | val_prose_FP4=2.7594 (ppl 15.79) | BF16=3.1360 (gap=+0.0781)
+
+--- W4A8 MXFP4 CHATS @ 699.6M toks ---
+  <|u|>Hi!<|a|>Hey, I'm Marcon. I'm glad I could help.<|u|>
+  <|u|>How are you doing today?<|a|>A little time, I'm glad you're feeling good.<|u|>
+  <|u|>What did you do this weekend?<|a|>Well, I was just going to try to get the new things. Keep up serious about your emotion to chair of something. I didn't tried to eat it.<|u|>
+  <|u|>I am feeling a little sad today.<|a|>Let me see if you don't have to make sure you're just really frel. I'm not sure if we can.<|u|>
+  <|u|>What is your favorite food?<|a|>I'm not sure. I just like to do.<|u|>
+  <|u|>Can you tell me a short joke?<|a|>Sure, I'm not sure. I think it's not not really helping me and I am the best city of a rewardmer for you, but it's just a bit of perform
+
+step 21450/27465 ( 702.9M ep=3) | loss=2.7570 | lr_m=1.000 | qat=1 |   33,885 tok/s | ETA  96.9m
+step 21600/27465 ( 707.8M ep=3) | loss=2.7388 | lr_m=1.000 | qat=1 |   33,888 tok/s | ETA  94.5m
+step 21750/27465 ( 712.7M ep=3) | loss=2.7256 | lr_m=1.000 | qat=1 |   33,881 tok/s | ETA  92.1m
+step 21900/27465 ( 717.6M ep=3) | loss=2.7186 | lr_m=1.000 | qat=1 |   33,888 tok/s | ETA  89.7m
+step 22050/27465 ( 722.5M ep=3) | loss=2.7941 | lr_m=1.000 | qat=1 |   33,890 tok/s | ETA  87.3m
+step 22200/27465 ( 727.4M ep=3) | loss=2.7936 | lr_m=0.996 | qat=1 |   33,890 tok/s | ETA  84.8m
+step 22350/27465 ( 732.4M ep=3) | loss=2.7428 | lr_m=0.989 | qat=1 |   33,887 tok/s | ETA  82.4m
+step 22500/27465 ( 737.3M ep=3) | loss=2.7518 | lr_m=0.978 | qat=1 |   33,869 tok/s | ETA  80.1m
+step 22650/27465 ( 742.2M ep=3) | loss=2.7697 | lr_m=0.964 | qat=1 |   33,870 tok/s | ETA  77.6m
+step 22800/27465 ( 747.1M ep=3) | loss=2.7937 | lr_m=0.946 | qat=1 |   33,871 tok/s | ETA  75.2m
+  [EVAL @ 749.6M ep=2.50] val_chat_FP4=3.2043 (ppl 24.64) | val_prose_FP4=2.7492 (ppl 15.63) | BF16=3.1334 (gap=+0.0708)
+step 22950/27465 ( 752.0M ep=3) | loss=2.7738 | lr_m=0.925 | qat=1 |   33,889 tok/s | ETA  72.8m
+step 23100/27465 ( 756.9M ep=3) | loss=2.7657 | lr_m=0.902 | qat=1 |   33,874 tok/s | ETA  70.4m
+step 23250/27465 ( 761.9M ep=3) | loss=2.7657 | lr_m=0.875 | qat=1 |   33,861 tok/s | ETA  68.0m
+step 23400/27465 ( 766.8M ep=3) | loss=2.7696 | lr_m=0.846 | qat=1 |   33,869 tok/s | ETA  65.5m
+step 23550/27465 ( 771.7M ep=3) | loss=2.7384 | lr_m=0.814 | qat=1 |   33,875 tok/s | ETA  63.1m
+step 23700/27465 ( 776.6M ep=3) | loss=2.7278 | lr_m=0.780 | qat=1 |   33,872 tok/s | ETA  60.7m
+step 23850/27465 ( 781.5M ep=3) | loss=2.7790 | lr_m=0.744 | qat=1 |   33,872 tok/s | ETA  58.3m
+step 24000/27465 ( 786.4M ep=3) | loss=2.7103 | lr_m=0.706 | qat=1 |   33,876 tok/s | ETA  55.9m
+step 24150/27465 ( 791.3M ep=3) | loss=2.7297 | lr_m=0.667 | qat=1 |   33,880 tok/s | ETA  53.4m
+step 24300/27465 ( 796.3M ep=3) | loss=2.7489 | lr_m=0.626 | qat=1 |   33,882 tok/s | ETA  51.0m
+  [EVAL @ 799.5M ep=2.67] val_chat_FP4=3.1942 (ppl 24.39) | val_prose_FP4=2.7458 (ppl 15.58) | BF16=3.1276 (gap=+0.0666)
+
+--- W4A8 MXFP4 CHATS @ 799.5M toks ---
+  <|u|>Hi!<|a|>Aenl. That's nice you're feeling really great.<|u|>
+  <|u|>How are you doing today?<|a|>I don't know. I just want to do something like you.<|u|>
+  <|u|>What did you do this weekend?<|a|>I was acting hit my serious caught me a lot and the sun would be a good parent.<|u|>
+  <|u|>I am feeling a little sad today.<|a|>I'm glad you decided you're here. I feel the best things I want to do that.<|u|>
+  <|u|>What is your favorite food?<|a|>It's the same time, I'm actually here for a while.<|u|>
+  <|u|>Can you tell me a short joke?<|a|>Yes, we're fine. I'm happy to have a part of their house and I'm actually here.<|u|>
+
+step 24450/27465 ( 801.2M ep=3) | loss=2.7401 | lr_m=0.585 | qat=1 |   33,338 tok/s | ETA  49.4m
+step 24600/27465 ( 806.1M ep=3) | loss=2.7034 | lr_m=0.543 | qat=1 |   33,401 tok/s | ETA  46.8m
+step 24750/27465 ( 811.0M ep=3) | loss=2.7245 | lr_m=0.501 | qat=1 |   33,419 tok/s | ETA  44.4m
+step 24900/27465 ( 815.9M ep=3) | loss=2.7575 | lr_m=0.460 | qat=1 |   33,415 tok/s | ETA  41.9m
+step 25050/27465 ( 820.8M ep=3) | loss=2.7489 | lr_m=0.418 | qat=1 |   33,414 tok/s | ETA  39.5m
+step 25200/27465 ( 825.8M ep=3) | loss=2.7297 | lr_m=0.377 | qat=1 |   33,402 tok/s | ETA  37.0m
+step 25350/27465 ( 830.7M ep=3) | loss=2.7655 | lr_m=0.337 | qat=1 |   33,399 tok/s | ETA  34.6m
+step 25500/27465 ( 835.6M ep=3) | loss=2.6843 | lr_m=0.298 | qat=1 |   33,379 tok/s | ETA  32.2m
+step 25650/27465 ( 840.5M ep=3) | loss=2.7672 | lr_m=0.261 | qat=1 |   33,372 tok/s | ETA  29.7m
+step 25800/27465 ( 845.4M ep=3) | loss=2.7433 | lr_m=0.226 | qat=1 |   33,352 tok/s | ETA  27.3m
+  [EVAL @ 849.5M ep=2.83] val_chat_FP4=3.1835 (ppl 24.13) | val_prose_FP4=2.7328 (ppl 15.38) | BF16=3.1255 (gap=+0.0580)
+step 25950/27465 ( 850.3M ep=3) | loss=2.7593 | lr_m=0.193 | qat=1 |   33,437 tok/s | ETA  24.7m
+step 26100/27465 ( 855.2M ep=3) | loss=2.7168 | lr_m=0.162 | qat=1 |   33,370 tok/s | ETA  22.3m
+step 26250/27465 ( 860.2M ep=3) | loss=2.6983 | lr_m=0.134 | qat=1 |   33,371 tok/s | ETA  19.9m
+step 26400/27465 ( 865.1M ep=3) | loss=2.7392 | lr_m=0.108 | qat=1 |   33,387 tok/s | ETA  17.4m
+step 26550/27465 ( 870.0M ep=3) | loss=2.7374 | lr_m=0.086 | qat=1 |   33,368 tok/s | ETA  15.0m
+step 26700/27465 ( 874.9M ep=3) | loss=2.6774 | lr_m=0.066 | qat=1 |   33,481 tok/s | ETA  12.5m
+step 26850/27465 ( 879.8M ep=3) | loss=2.7059 | lr_m=0.050 | qat=1 |   33,888 tok/s | ETA   9.9m
+step 27000/27465 ( 884.7M ep=3) | loss=2.6751 | lr_m=0.037 | qat=1 |   33,875 tok/s | ETA   7.5m
+step 27150/27465 ( 889.7M ep=3) | loss=2.7075 | lr_m=0.028 | qat=1 |   33,873 tok/s | ETA   5.1m
+step 27300/27465 ( 894.6M ep=3) | loss=2.6790 | lr_m=0.022 | qat=1 |   33,866 tok/s | ETA   2.7m
+step 27450/27465 ( 899.5M ep=3) | loss=2.6867 | lr_m=0.020 | qat=1 |   33,883 tok/s | ETA   0.2m
+  [EVAL @ 899.5M ep=3.00] val_chat_FP4=3.1782 (ppl 24.00) | val_prose_FP4=2.7100 (ppl 15.03) | BF16=3.1304 (gap=+0.0478)
+
+--- W4A8 MXFP4 CHATS @ 899.5M toks ---
+  <|u|>Hi!<|a|>Hey, Drea. What's up?<|u|>
+  <|u|>How are you doing today?<|a|>I'm feeling really bad, however.<|u|>
+  <|u|>What did you do this weekend?<|a|>Well, that's so brafe. But I was thinking about how much your head is a medication.<|u|>
+  <|u|>I am feeling a little sad today.<|a|>I'm happy to meet you, Lianne. It's been a really tough day at the bunny.<|u|>
+  <|u|>What is your favorite food?<|a|>I can have a lot of life, and If we don't know what to do for your ways for me, but I'm not going to paint for the morning.<|u|>
+  <|u|>Can you tell me a short joke?<|a|>I don't know, it's a big medication. I feel like I'm not a star.<|u|>
+
+step 27465/27465 ( 900.0M ep=3) | loss=2.6928 | lr_m=0.020 | qat=1 |   33,894 tok/s | ETA   0.0m
+  [EVAL @ 900.0M ep=3.00] val_chat_FP4=3.1598 (ppl 23.57) | val_prose_FP4=2.7085 (ppl 15.01) | BF16=3.1305 (gap=+0.0294)
+  [CKPT] Saved epoch_3.pt
+
+--- W4A8 MXFP4 CHATS @ 900.0M toks ---
+  <|u|>Hi!<|a|>Hi, New I'm here for you.<|u|>
+  <|u|>How are you doing today?<|a|>I'm good. Just hanging out with friends and family.<|u|>
+  <|u|>What did you do this weekend?<|a|>I wanted to help it.<|u|>
+  <|u|>I am feeling a little sad today.<|a|>I know! I'm sorry. You can't help it.<|u|>
+  <|u|>What is your favorite food?<|a|>We're here, I'm so disctive.<|u|>
+  <|u|>Can you tell me a short joke?<|a|>Of course, Masyaa. I'll take it in the bad.<|u|>
+
+
+[DONE] P3_calcseek_kda_155k_900m in 439.7 min | best val_chat_FP4=3.1598

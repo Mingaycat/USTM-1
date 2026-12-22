@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.so
+*.exe
+*.o
+*.out
+.DS_Store
+.venv/
+venv/
+calculator/build-fx/
+data/
+runs/
+logs/
